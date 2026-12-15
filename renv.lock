@@ -454,7 +454,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "e6b423128af7e98a358c19848101057aefc48d2b"
+      "RemoteSha": "82219ae3a95022da2ec9eff3482f83edcc24923c"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
