@@ -23,4 +23,7 @@ Imports:
     stats,
     utils,
     grDevices
+Remotes:
+    jasp-stats/jaspBase,
+    jasp-stats/jaspGraphs
 Config/roxygen2/version: 8.0.0
